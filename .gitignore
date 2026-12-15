@@ -1,0 +1,115 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*credentials*.json
+# Python and JavaScript dependencies
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+# Build and test output
+dist/
+build/
+coverage/
+.coverage
+playwright-report/
+test-results/
+*.log
+# Local data, models and generated output
+/data/
+/artifacts/
+/backups/
+/reports/
+/project-audit/
+/scratch/
+/VIVA_PREPARATION/
+*.db
+*.db-*
+*.sqlite*
+*.parquet
+*.joblib
+*.pkl
+*.tif
+*.tiff
+.chrome-temp-profile/
+
+# Original project rules
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project generated data
+/data/raw/*
+/data/processed/*
+/data/fixtures/*
+/artifacts/models/*
+/artifacts/shap/*
+/artifacts/validation/*
+/artifacts/reports/*
+
+# Large untracked experimental datasets (>75MB each)
+artifacts/ml_freeze/sentinel_sensitivity/sentinel_local_effect.csv
+artifacts/ml_freeze/sentinel_sensitivity/sentinel_spatial_proximity.csv
+
+# Local scratch workspaces
+scratch/
+backups/
+.chrome-temp-profile/
+scratch_user_prompt.txt
+
+# College submission templates & evaluation files (contain local student data)
+docs/submission/
+
+# Logs and test coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+.coverage
+htmlcov/
+
+# Local binary backups and editor artifacts
+*.dump
+*.bak
+*.swp
+*.swo
+
+
